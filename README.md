@@ -47,6 +47,7 @@ My name is Juha Ala-Rantala, and I'm an end-to-end developer who's always intere
 
 #### 🏫 Academy
 - 📓[TUNI Projects](https://github.com/Koodattu/tuni-projects)
+  - 📖[Trepo Analytics](https://github.com/Koodattu/trepo-analytics)
   - 🛟[Unity 3D AI Assistant](https://github.com/Koodattu/unity-3d-ai-assistant)
   - 📞[Whats AI Assistant](https://github.com/Koodattu/whats-ai-assistant)
   - 🔊[AI Voice Assistant Framework](https://github.com/Koodattu/TUNI-Projects/tree/main/voice-ai-assistant-framework)
@@ -54,11 +55,11 @@ My name is Juha Ala-Rantala, and I'm an end-to-end developer who's always intere
   
 - 📘[SeAMK Projects](https://github.com/Koodattu/seamk-projects)
   - 📅[SeAMK Lukkari](https://github.com/Koodattu/SeAMK-Lukkari)
-  - 📱[Räccis SeAMK Food Royale](https://github.com/Koodattu/SeAMK-Projects/tree/main/jere-food-royale-android)
+  - 🍛[Räccis SeAMK Food Royale](https://github.com/Koodattu/SeAMK-Projects/tree/main/jere-food-royale-android)
   - ☕[Tsumppi Coffee Shop](https://github.com/Koodattu/tsumppi-coffee-shop)
   - 🎓[SeAMK WinhaWille](https://github.com/Koodattu/SeAMK-Projects/tree/main/seamk-winhawille)
   - 🍔[SeAMK Ruoka](https://github.com/Koodattu/SeAMK-Projects/tree/main/seamk-ruoka)
 
 #### 🥪 Food
 - 🍱[Sodexo Lunch Menu App](https://github.com/Koodattu/sodexo-flutter-lunch-app)
-- 🍱[Staff Restaurant Lunch Menu App](https://github.com/Koodattu/lunch-menu-app)
+- 🍲[Staff Restaurant Lunch Menu App](https://github.com/Koodattu/lunch-menu-app)
