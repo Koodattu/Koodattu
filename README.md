@@ -22,11 +22,11 @@ My name is Juha Ala-Rantala, and I'm an end-to-end developer who's always intere
 - And lastly nothing beats motor vehicles like **🚗 Cars**, and the thrill of **🏍️ Bikes**
 
 ### 🚀 Project highlights
-
+- 🌐[Personal Website](https://github.com/Koodattu/ala-ranta.la)
 - 🌌[All Projects Showcase](https://github.com/Koodattu/projects)
 
 #### 🧹 Misc
-- 🌐[Personal Website and Digital Portfolio](https://github.com/Koodattu/ala-ranta.la)
+- 🌚[Niilo22 Luikautus Search](https://github.com/Koodattu/niilo22-dev)
 
 #### ✨ GenAI
 - 🪄[AI-Powered Web Dev Workshop Playground](https://github.com/Koodattu/ai-workshop-playground)
