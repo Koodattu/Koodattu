@@ -1,3 +1,5 @@
+![Banner](assets/bannerpng.png)
+
 # Hello there 👋
 
 My name is Juha Ala-Rantala, and I'm an end-to-end developer who's always interested in building something new!
