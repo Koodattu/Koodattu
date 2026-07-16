@@ -1,4 +1,4 @@
-![Banner](assets/bannerpng.png)
+![Banner](assets/banner.png)
 
 # Hello there 👋
 
