@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koodattu · Profile README previews</title>
+  <link rel="icon" href="juha.webp">
+  <link rel="stylesheet" href="profile.css">
+  <script defer src="preview.js"></script>
+</head>
+<body>
+<!-- GitHub Octicons, https://github.com/primer/octicons
+MIT License
+
+Copyright (c) 2026 GitHub Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
+<symbol id='mark-github' viewBox='0 0 24 24'><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='book' viewBox='0 0 16 16'><path d="M0 1.75A.75.75 0 0 1 .75 1h4.253c1.227 0 2.317.59 3 1.501A3.743 3.743 0 0 1 11.006 1h4.245a.75.75 0 0 1 .75.75v10.5a.75.75 0 0 1-.75.75h-4.507a2.25 2.25 0 0 0-1.591.659l-.622.621a.75.75 0 0 1-1.06 0l-.622-.621A2.25 2.25 0 0 0 5.258 13H.75a.75.75 0 0 1-.75-.75Zm7.251 10.324.004-5.073-.002-2.253A2.25 2.25 0 0 0 5.003 2.5H1.5v9h3.757a3.75 3.75 0 0 1 1.994.574ZM8.755 4.75l-.004 7.322a3.752 3.752 0 0 1 1.992-.572H14.5v-9h-3.495a2.25 2.25 0 0 0-2.25 2.25Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='repo' viewBox='0 0 16 16'><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='project' viewBox='0 0 16 16'><path d="M1.75 0h12.5C15.216 0 16 .784 16 1.75v12.5A1.75 1.75 0 0 1 14.25 16H1.75A1.75 1.75 0 0 1 0 14.25V1.75C0 .784.784 0 1.75 0ZM1.5 1.75v12.5c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25ZM11.75 3a.75.75 0 0 1 .75.75v7.5a.75.75 0 0 1-1.5 0v-7.5a.75.75 0 0 1 .75-.75Zm-8.25.75a.75.75 0 0 1 1.5 0v5.5a.75.75 0 0 1-1.5 0ZM8 3a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 3Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='package' viewBox='0 0 16 16'><path d="m8.878.392 5.25 3.045c.54.314.872.89.872 1.514v6.098a1.75 1.75 0 0 1-.872 1.514l-5.25 3.045a1.75 1.75 0 0 1-1.756 0l-5.25-3.045A1.75 1.75 0 0 1 1 11.049V4.951c0-.624.332-1.201.872-1.514L7.122.392a1.75 1.75 0 0 1 1.756 0ZM7.875 1.69l-4.63 2.685L8 7.133l4.755-2.758-4.63-2.685a.248.248 0 0 0-.25 0ZM2.5 5.677v5.372c0 .09.047.171.125.216l4.625 2.683V8.432Zm6.25 8.271 4.625-2.683a.25.25 0 0 0 .125-.216V5.677L8.75 8.432Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='star' viewBox='0 0 16 16'><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='people' viewBox='0 0 16 16'><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='organization' viewBox='0 0 16 16'><path d="M1.75 16A1.75 1.75 0 0 1 0 14.25V1.75C0 .784.784 0 1.75 0h8.5C11.216 0 12 .784 12 1.75v12.5c0 .085-.006.168-.018.25h2.268a.25.25 0 0 0 .25-.25V8.285a.25.25 0 0 0-.111-.208l-1.055-.703a.749.749 0 1 1 .832-1.248l1.055.703c.487.325.779.871.779 1.456v5.965A1.75 1.75 0 0 1 14.25 16h-3.5a.766.766 0 0 1-.197-.026c-.099.017-.2.026-.303.026h-3a.75.75 0 0 1-.75-.75V14h-1v1.25a.75.75 0 0 1-.75.75Zm-.25-1.75c0 .138.112.25.25.25H4v-1.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 .75.75v1.25h2.25a.25.25 0 0 0 .25-.25V1.75a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25ZM3.75 6h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5ZM3 3.75A.75.75 0 0 1 3.75 3h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 3 3.75Zm4 3A.75.75 0 0 1 7.75 6h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 7 6.75ZM7.75 3h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5ZM3 9.75A.75.75 0 0 1 3.75 9h.5a.75.75 0 0 1 0 1.5h-.5A.75.75 0 0 1 3 9.75ZM7.75 9h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1 0-1.5Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='location' viewBox='0 0 16 16'><path d="m12.596 11.596-3.535 3.536a1.5 1.5 0 0 1-2.122 0l-3.535-3.536a6.5 6.5 0 1 1 9.192-9.193 6.5 6.5 0 0 1 0 9.193Zm-1.06-8.132v-.001a5 5 0 1 0-7.072 7.072L8 14.07l3.536-3.534a5 5 0 0 0 0-7.072ZM8 9a2 2 0 1 1-.001-3.999A2 2 0 0 1 8 9Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='link' viewBox='0 0 16 16'><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='sun' viewBox='0 0 16 16'><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0ZM3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8Zm13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8Zm-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13Zm3.536-1.464a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='moon' viewBox='0 0 16 16'><path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='sync' viewBox='0 0 16 16'><path d="M1.705 8.005a.75.75 0 0 1 .834.656 5.5 5.5 0 0 0 9.592 2.97l-1.204-1.204a.25.25 0 0 1 .177-.427h3.646a.25.25 0 0 1 .25.25v3.646a.25.25 0 0 1-.427.177l-1.38-1.38A7.002 7.002 0 0 1 1.05 8.84a.75.75 0 0 1 .656-.834ZM8 2.5a5.487 5.487 0 0 0-4.131 1.869l1.204 1.204A.25.25 0 0 1 4.896 6H1.25A.25.25 0 0 1 1 5.75V2.104a.25.25 0 0 1 .427-.177l1.38 1.38A7.002 7.002 0 0 1 14.95 7.16a.75.75 0 0 1-1.49.178A5.5 5.5 0 0 0 8 2.5Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='link-external' viewBox='0 0 16 16'><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2Zm6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+<symbol id='repo-forked' viewBox='0 0 16 16'><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z" xmlns="http://www.w3.org/2000/svg" /></symbol>
+</svg>
+  <a class="skip" href="#readme">Skip to README</a>
+  <header>
+    <div class="top">
+      <a class="brand" href="https://github.com/Koodattu" aria-label="Koodattu on GitHub">
+        <svg aria-hidden="true"><use href="#mark-github"/></svg> Koodattu
+      </a>
+      <fieldset>
+        <legend class="sr">README preview</legend>
+        <label><input type="radio" name="concept" value="github" checked><span>GitHub</span></label>
+        <label><input type="radio" name="concept" value="workbench"><span>Workbench</span></label>
+        <label><input type="radio" name="concept" value="machine"><span>Project machine</span></label>
+        <label><input type="radio" name="concept" value="exhibition"><span>Exhibition</span></label>
+      </fieldset>
+      <div class="tools">
+        <button id="replay" aria-label="Replay animation" title="Replay animation"><svg aria-hidden="true"><use href="#sync"/></svg></button>
+        <button id="theme" aria-label="Switch to light mode" title="Switch to light mode">
+          <svg aria-hidden="true"><use href="#sun"/></svg>
+        </button>
+        <img class="avatar" width="32" height="32" src="juha.webp" alt="">
+      </div>
+    </div>
+    <nav aria-label="Profile">
+      <a href="#readme" aria-current="page"><svg><use href="#book"/></svg>Overview</a>
+      <a href="https://github.com/Koodattu?tab=repositories"><svg><use href="#repo"/></svg>Repositories</a>
+      <a href="https://github.com/Koodattu?tab=projects"><svg><use href="#project"/></svg>Projects</a>
+      <a href="https://github.com/Koodattu?tab=packages"><svg><use href="#package"/></svg>Packages</a>
+      <a href="https://github.com/Koodattu?tab=stars"><svg><use href="#star"/></svg>Stars</a>
+    </nav>
+  </header>
+
+  <main>
+    <aside aria-label="Profile">
+      <div class="identity">
+        <div class="portrait">
+          <img class="avatar" width="296" height="296" src="juha.webp" alt="Juha Ala-Rantala">
+          <span title="frame of mind">🚀</span>
+        </div>
+        <h1>Juha Ala-Rantala <span>Koodattu · <small>he/him</small></span></h1>
+      </div>
+      <div class="bio">
+        <p>Collection of (never-to-be-finished) personal side projects.</p>
+        <a class="live" href="https://github.com/Koodattu">View live profile <svg><use href="#link-external"/></svg></a>
+        <p class="counts"><svg><use href="#people"/></svg> <a href="https://github.com/Koodattu?tab=followers"><b>5</b> followers</a> · <a href="https://github.com/Koodattu?tab=following"><b>0</b> following</a></p>
+        <ul>
+          <li><svg><use href="#organization"/></svg>Clevoy Oy</li>
+          <li><svg><use href="#location"/></svg>Finland</li>
+          <li><svg><use href="#link"/></svg><a href="https://ala-ranta.la/">https://ala-ranta.la</a></li>
+          <li><svg><use href="#link"/></svg><a href="https://koodattu.dev/">https://koodattu.dev</a></li>
+          <li><svg><use href="#link"/></svg><a href="https://vaarattu.tv/">https://vaarattu.tv</a></li>
+        </ul>
+        <h2>Highlights</h2>
+        <span class="pro">PRO</span>
+      </div>
+    </aside>
+
+    <div class="overview">
+      <article id="readme">
+        <div class="filename"><a href="https://github.com/Koodattu/Koodattu">Koodattu</a> / README.md</div>
+        <!-- GitHub Markdown API output from github/README.md, with local image paths. -->
+        <div id="github" class="markdown-body">
+<themed-picture data-catalyst-inline="true"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github/art/night.svg">
+  <img src="github/art/day.svg" width="100%" alt="A desk with a guitar, a sleeping cat and a window over a Finnish lake.">
+</picture></themed-picture>
+<h2 align="center" dir="auto">My hobbies keep turning into software.</h2>
+<p align="center" dir="auto">Moi! I’m Juha, a developer from Seinäjoki, Finland and CTO at <a href="https://clevoy.io/" rel="nofollow">Clevoy</a>.</p>
+<p dir="auto"><themed-picture data-catalyst-inline="true"><picture><img align="right" width="104" src="github/art/hello.webp" alt="Juha waving"></picture></themed-picture></p>
+<p dir="auto"><strong>Two names, one Juha.</strong> I write code as Koodattu and stream as <a href="https://twitch.tv/vaarattu" rel="nofollow">Vaarattu</a>.</p>
+<p dir="auto">Open the four chapters to find the name of the cat on my desk. Each one hides a letter.</p>
+<br clear="right">
+<details name="user-content-chapter">
+<summary><themed-picture data-catalyst-inline="true"><picture><img src="github/art/shield.webp" width="68" align="middle" alt=""></picture></themed-picture>   <strong>Gaming &amp; VR</strong></summary>
+<p dir="auto"><themed-picture data-catalyst-inline="true"><picture><img align="right" width="108" src="github/art/gamer.webp" alt="Juha in raid gear"></picture></themed-picture></p>
+<p dir="auto"><strong>The guild behind the game</strong></p>
+<p dir="auto">I love getting lost in a game, especially in VR. World of Warcraft brings out another side of me. After a night of raiding, I want to see how every other guild in Finland is doing, too.</p>
+<details>
+<summary>What I built for players</summary>
+<ul dir="auto">
+<li><a href="https://github.com/Koodattu/suomiwow.vaarattu.tv">SuomiWoW</a> follows Finnish guilds through each raid tier.</li>
+<li><a href="https://github.com/Koodattu/wow-character-analyzer">Character Analyzer</a> looks at performance in raids and dungeons.</li>
+<li><a href="https://github.com/Koodattu/wow-profession-profit-calculation">Copper</a> checks whether crafting an item beats selling the materials.</li>
+</ul>
+</details>
+<p dir="auto">The first letter is etched into the shield. <kbd>K</kbd></p>
+<br clear="right">
+</details>
+<details name="user-content-chapter">
+<summary><themed-picture data-catalyst-inline="true"><picture><img src="github/art/headphones.webp" width="68" align="middle" alt=""></picture></themed-picture>   <strong>Music &amp; streaming</strong></summary>
+<p dir="auto"><themed-picture data-catalyst-inline="true"><picture><img align="right" width="108" src="github/art/music.webp" alt="Juha with headphones and a guitar"></picture></themed-picture></p>
+<p dir="auto"><strong>Behind the headphones</strong></p>
+<p dir="auto">I’ll give just about any genre a listen. I play guitar and piano, and when I’m live as <a href="https://twitch.tv/vaarattu" rel="nofollow">Vaarattu</a>, I let chat pick the soundtrack. The stream doubles as my playground for ideas about video, audio and AI.</p>
+<details>
+<summary>Inside my stream setup</summary>
+<ul dir="auto">
+<li><a href="https://github.com/Koodattu/vaarattu.tv">Vaarattu.tv</a> tells the stories behind chat messages, emotes and watch time.</li>
+<li><a href="https://github.com/Koodattu/ai-vaarabot-ttv">Vaarabot</a> is a chat bot that can see what’s on the stream.</li>
+<li><a href="https://github.com/Koodattu/vaarattu-shorts-clipper">Shorts Clipper</a> is an experiment in finding conversations worth clipping from Finnish streams.</li>
+</ul>
+</details>
+<p dir="auto">The second letter is on the cassette. <kbd>I</kbd></p>
+<br clear="right">
+</details>
+<details name="user-content-chapter">
+<summary><themed-picture data-catalyst-inline="true"><picture><img src="github/art/mic.webp" width="68" align="middle" alt=""></picture></themed-picture>   <strong>My path to CTO</strong></summary>
+<p dir="auto"><themed-picture data-catalyst-inline="true"><picture><img align="right" width="108" src="github/art/speaker.webp" alt="Juha holding a microphone"></picture></themed-picture></p>
+<p dir="auto"><strong>From industrial software to AI workshops</strong></p>
+<p dir="auto">I started out writing industrial software. After engineering studies at SeAMK, I earned my master’s and researched applied AI at Tampere University. Now I lead technology at Clevoy and still build everything from the mobile app to the infrastructure behind it.</p>
+<details>
+<summary>Talks and experiments</summary>
+<ul dir="auto">
+<li><a href="https://github.com/Koodattu/lakeus-devaus-2026">Lakeus-Devaus</a> covers how AI changed software development from 2022 to 2026.</li>
+<li><a href="https://github.com/Koodattu/kuopio-pelaa-2026">Kuopio Pelaa</a> pairs a talk with a hands-on game prototyping workshop.</li>
+<li><a href="https://github.com/Koodattu/live-voting-visualization">Live Voting</a> lets the audience steer a talk from their phones.</li>
+</ul>
+</details>
+<p dir="auto">The third letter is taped to the microphone. <kbd>S</kbd></p>
+<br clear="right">
+</details>
+<details name="user-content-chapter">
+<summary><themed-picture data-catalyst-inline="true"><picture><img src="github/art/bowl.webp" width="68" align="middle" alt=""></picture></themed-picture>   <strong>Off duty</strong></summary>
+<p dir="auto"><themed-picture data-catalyst-inline="true"><picture><img align="right" width="108" src="github/art/coffee.webp" alt="Juha taking a coffee break"></picture></themed-picture></p>
+<p dir="auto"><strong>Coffee first. Then we’ll see.</strong></p>
+<p dir="auto">Coffee is a daily ritual. I lift weights, bike and take long walks to clear my head. I’m also into cars, motorbikes and cooking. A good evening might end with a film or a few more episodes than I planned.</p>
+<details>
+<summary>Things I made for everyday life</summary>
+<ul dir="auto">
+<li><a href="https://github.com/Koodattu/lounaspaikka-recommendations">Mihin lounaalle?</a> compares lunch menus within 50 km of Seinäjoki.</li>
+<li><a href="https://github.com/Koodattu/autokauppa-analysis">Autokauppa</a> explores the Finnish car market through vehicle listings.</li>
+</ul>
+</details>
+<p dir="auto">The last letter is at the bottom of the bowl. <kbd>U</kbd></p>
+<br clear="right">
+</details>
+<hr>
+<details>
+<summary><themed-picture data-catalyst-inline="true"><picture><img src="github/art/cat.webp" width="64" align="middle" alt=""></picture></themed-picture>   <strong>What’s my name?</strong></summary>
+<p dir="auto"><strong>Kisu!</strong> You found the cat’s notebook. Here are three projects I was sitting on.</p>
+<ul dir="auto">
+<li><a href="https://github.com/Koodattu/lid-less">Lid Less</a> keeps a MacBook awake with the lid closed. More room for a nap.</li>
+<li><a href="https://github.com/Koodattu/niilo22-dev">Niilo22.dev</a> finds the exact moment someone said that one Finnish phrase.</li>
+<li><a href="https://github.com/Koodattu/trepo-analytics">Trepo Analytics</a> takes you down a rabbit hole in Tampere University’s research archive.</li>
+</ul>
+</details>
+<p align="center" dir="auto"><a href="https://github.com/Koodattu/projects">All projects</a>   ·   <a href="https://github.com/Koodattu/project-ideas">Project ideas</a>   ·   <a href="https://ala-ranta.la/" rel="nofollow">My website</a></p>
+        </div>
+        <div id="workbench" hidden>
+          <div class="landscape">
+            <img src="workbench.webp" width="1672" height="941" alt="A programmer’s desk with a guitar, a sleeping cat and a window overlooking a Finnish lake.">
+            <svg viewBox="0 0 1672 470" aria-hidden="true">
+              <g class="night">
+                <path class="streak" d="M0 0l124 -45 -103 42Z" fill="#fff"/>
+                <path class="glint" d="M915 93l3 17 17 3-17 3-3 17-3-17-17-3 17-3Z" fill="white"/>
+                <path class="glint late" d="M1167 20l3 15 15 3-15 3-3 15-3-15-15-3 15-3Z" fill="white"/>
+              </g>
+              <g class="day" stroke="#413957" stroke-linecap="round" fill="none" stroke-width="4">
+                <path d="M1090 90q13 0 18 10 5-10 18-10m11-19q10 0 15 9 4-9 15-9m-19 35q8 0 12 7 3-7 12-7"/>
+              </g>
+              <g class="water" stroke="#fff9cd" stroke-width="3">
+                <path d="M1382 289h25m-3 6h28m-331 9h52m305 14h33m-291-6h14m-206-15h20"/>
+              </g>
+            </svg>
+          </div>
+          <h2>My hobbies keep turning into software.</h2>
+          <p>Moi! I’m Juha, a developer from Seinäjoki, Finland and CTO at <a href="https://clevoy.io/">Clevoy</a>.</p>
+
+          <div class="interests">
+            <details name="interest">
+              <summary><span class="item shield"></span>Gaming</summary>
+              <div class="story">
+                <span class="character shield" aria-hidden="true"></span>
+                <div>
+                  <h3>The guild behind the game</h3>
+                  <p>I love getting lost in a game, especially in VR. World of Warcraft brings out another side of me. After a night of raiding, I want to see how every other guild in Finland is doing, too.</p>
+                  <details class="projects">
+                    <summary>What I built for players</summary>
+                    <ul>
+                      <li><a href="https://github.com/Koodattu/suomiwow.vaarattu.tv">SuomiWoW</a> Follow Finnish guilds through each raid tier.</li>
+                      <li><a href="https://github.com/Koodattu/wow-character-analyzer">Character Analyzer</a> See how a character performs in raids and dungeons.</li>
+                      <li><a href="https://github.com/Koodattu/wow-profession-profit-calculation">Copper</a> Check whether crafting an item beats selling the materials.</li>
+                    </ul>
+                  </details>
+                </div>
+              </div>
+            </details>
+            <details name="interest">
+              <summary><span class="item headphones"></span>On air</summary>
+              <div class="story">
+                <span class="character headphones" aria-hidden="true"></span>
+                <div>
+                  <h3>Behind the headphones</h3>
+                  <p>I’ll give just about any genre a listen. I play guitar and piano, and when I’m live as <a href="https://twitch.tv/vaarattu">Vaarattu</a>, I let chat pick the soundtrack. The stream doubles as my playground for ideas about video, audio and AI.</p>
+                  <details class="projects">
+                    <summary>Inside my stream setup</summary>
+                    <ul>
+                      <li><a href="https://github.com/Koodattu/vaarattu.tv">Vaarattu.tv</a> See the stories behind chat messages, emotes and watch time.</li>
+                      <li><a href="https://github.com/Koodattu/ai-vaarabot-ttv">Vaarabot</a> A chat bot that can see what’s on the stream.</li>
+                      <li><a href="https://github.com/Koodattu/vaarattu-shorts-clipper">Shorts Clipper</a> An experiment in finding conversations worth clipping from Finnish streams.</li>
+                    </ul>
+                  </details>
+                </div>
+              </div>
+            </details>
+            <details name="interest">
+              <summary><span class="item mic"></span>My path</summary>
+              <div class="story">
+                <span class="character mic" aria-hidden="true"></span>
+                <div>
+                  <h3>From industrial software to AI workshops</h3>
+                  <p>I started out writing industrial software. After engineering studies at SeAMK, I earned my master’s and researched applied AI at Tampere University. Now I lead technology at Clevoy and still build everything from the mobile app to the infrastructure behind it.</p>
+                  <details class="projects">
+                    <summary>Talks and experiments</summary>
+                    <ul>
+                      <li><a href="https://github.com/Koodattu/lakeus-devaus-2026">Lakeus-Devaus</a> How AI changed software development, from 2022 to 2026.</li>
+                      <li><a href="https://github.com/Koodattu/kuopio-pelaa-2026">Kuopio Pelaa</a> A talk and a hands-on game prototyping workshop.</li>
+                      <li><a href="https://github.com/Koodattu/live-voting-visualization">Live Voting</a> Let the audience steer a talk from their phones.</li>
+                    </ul>
+                  </details>
+                </div>
+              </div>
+            </details>
+            <details name="interest">
+              <summary><span class="item bowl"></span>Off duty</summary>
+              <div class="story">
+                <span class="character bowl" aria-hidden="true"></span>
+                <div>
+                  <h3>Coffee first. Then we’ll see.</h3>
+                  <p>Coffee is a daily ritual. I lift weights, bike and take long walks to clear my head. I’m also into cars, motorbikes and cooking. A good evening might end with a film or a few more episodes than I planned.</p>
+                  <details class="projects">
+                    <summary>Things I made for everyday life</summary>
+                    <ul>
+                      <li><a href="https://github.com/Koodattu/lounaspaikka-recommendations">Mihin lounaalle?</a> Compare lunch menus within 50 km of Seinäjoki.</li>
+                      <li><a href="https://github.com/Koodattu/autokauppa-analysis">Autokauppa</a> Explore the Finnish car market through vehicle listings.</li>
+                    </ul>
+                  </details>
+                </div>
+              </div>
+            </details>
+          </div>
+          <div class="story welcome">
+            <span class="character" aria-hidden="true"></span>
+            <div>
+              <h3>Two names, one Juha.</h3>
+              <p>I write code as <strong>Koodattu</strong> and stream as <a href="https://twitch.tv/vaarattu">Vaarattu</a>. Pick an item above to meet the person behind both names.</p>
+            </div>
+          </div>
+          <footer class="journey">
+            <div class="discoveries" aria-live="polite">
+              <p id="progress"><span class="character cat" aria-hidden="true"></span><span><b>0 of 4 explored</b><br>Visit all four to wake the cat.</span></p>
+              <details id="notebook" hidden>
+                <summary><span class="character cat" aria-hidden="true"></span><span><b>4 of 4 explored</b><br>The cat’s notebook</span></summary>
+                <div>
+                  <h3>Three projects the cat was sitting on</h3>
+                  <ul>
+                      <li><a href="https://github.com/Koodattu/lid-less">Lid Less</a> Keep a MacBook awake with the lid closed. Ideal for a cat that wants the keyboard.</li>
+                      <li><a href="https://github.com/Koodattu/niilo22-dev">Niilo22.dev</a> Find the exact moment someone said that one Finnish phrase.</li>
+                      <li><a href="https://github.com/Koodattu/trepo-analytics">Trepo Analytics</a> Go down a rabbit hole in Tampere University’s research archive.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+            <div class="destinations">
+              <a href="https://github.com/Koodattu/projects"><svg aria-hidden="true"><use href="#repo"/></svg>Projects</a>
+              <a href="https://github.com/Koodattu/project-ideas"><svg aria-hidden="true"><use href="#book"/></svg>Ideas</a>
+              <a href="https://ala-ranta.la/"><svg aria-hidden="true"><use href="#link-external"/></svg>Website</a>
+            </div>
+          </footer>
+        </div>
+
+        <div id="machine" hidden>
+          <svg class="machine-art" viewBox="0 0 900 288" role="img" aria-label="A little orange machine turns gaming, music and lunch into a raid timeline, a song queue and a menu app." xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                <circle cx="8" cy="8" r="1" fill="#454262"/>
+              </pattern>
+              <linearGradient id="case" x2="0" y2="1">
+                <stop stop-color="#ffcf77"/><stop offset="1" stop-color="#f77956"/>
+              </linearGradient>
+              <linearGradient id="sky" x2="1" y2=".6">
+                <stop stop-color="#19192e"/><stop offset=".5" stop-color="#312645"/><stop offset="1" stop-color="#121828"/>
+              </linearGradient>
+              <g id="spark" fill="#ffdf92"><path d="M0-10 2-2 9 0 2 2 0 10 -2 2 -9 0 -2-2Z"/></g>
+              <g id="port" stroke="#151328" stroke-width="4">
+                <rect width="24" height="34" rx="6" fill="#85809e"/>
+                <path d="M8 5v21" stroke="#ccc8d5"/>
+              </g>
+              <g id="window">
+                <rect x="3" y="5" width="150" height="72" rx="8" fill="#100f22"/>
+                <rect width="150" height="72" rx="8" fill="#25263f" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M0 16h150" stroke="currentColor" stroke-width="2"/>
+                <path d="M10 8h.1m8 0h.1m8 0h.1" stroke="currentColor" stroke-linecap="round" stroke-width="5"/>
+              </g>
+              <path id="wire" d="M144 53H245q20 0 20 20v16q0 18 18 18H350 M144 144H350 M144 235H245q20 0 20-20v-16q0-18 18-18H350"/>
+            </defs>
+            <rect width="900" height="288" fill="url(#sky)"/>
+            <rect width="900" height="288" fill="url(#dots)"/>
+            <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <g stroke="#0f1123" stroke-width="19">
+                <use href="#wire"/><use href="#wire" transform="translate(900) scale(-1 1)"/>
+              </g>
+              <g stroke="#696481" stroke-width="12">
+                <use href="#wire"/><use href="#wire" transform="translate(900) scale(-1 1)"/>
+              </g>
+              <g stroke="#323149" stroke-width="7">
+                <use href="#wire"/><use href="#wire" transform="translate(900) scale(-1 1)"/>
+              </g>
+              <g stroke-width="5" stroke-dasharray="20 38">
+                <use href="#wire" stroke="#ffd277" class="incoming"/>
+                <use href="#wire" stroke="#74f6d2" class="outgoing" transform="translate(900) scale(-1 1)"/>
+              </g>
+              <!-- Gamepad -->
+              <g stroke="#151328" stroke-width="4">
+                <path fill="#9485e5" d="M57 42Q61 20 82 26l15 5h16l14-5q22-6 28 16l8 28q3 23-15 18l-20-17H82L62 88Q44 93 48 70Z"/>
+                <path fill="#c6bdff" d="M57 37Q61 15 82 21l15 5h16l14-5q22-6 28 16l8 28q3 23-15 18l-20-17H82L62 83Q44 88 48 65Z"/>
+                <path d="M69 45h18m-9-9v18" stroke-width="7"/>
+                <circle cx="129" cy="48" r="5" fill="#ff847f"/><circle cx="142" cy="38" r="5" fill="#ffe38b"/>
+                <path d="M99 52h3m8 0h3"/>
+              </g>
+              <!-- Headphones -->
+              <path d="M68 150v-10a37 37 0 0 1 74 0v10" stroke="#100f22" stroke-width="18"/>
+              <path d="M68 150v-10a37 37 0 0 1 74 0v10" stroke="#fb87a7" stroke-width="10"/>
+              <g fill="#ffadbe" stroke="#151328" stroke-width="4">
+                <rect x="57" y="135" width="27" height="38" rx="10"/><rect x="126" y="135" width="27" height="38" rx="10"/>
+                <path d="M76 137v34m58-34v34"/>
+              </g>
+              <path d="M97 152v-7m8 13v-19m8 13v-7" stroke="#ff91a9" stroke-width="4"/>
+              <!-- Lunch -->
+              <path d="M119 235l35-39m-21 39 36-32" stroke="#fac67a" stroke-width="5"/>
+              <path d="M77 234q13-34 34-10 18-14 28 10" fill="#ffe7ac" stroke="#151328" stroke-width="3"/>
+              <path d="M86 262h39v9H86zM55 231h100q-6 33-50 34-44-1-50-34Z" fill="#6ddac6" stroke="#151328" stroke-width="4"/>
+              <path d="M64 240h82" stroke="#ebffce" stroke-width="4"/>
+              <path d="M82 216q5-6 0-10t0-10m16 13q5-6 0-10t0-9" stroke="#ede2cf" stroke-width="3"/>
+              <!-- Processing unit -->
+              <use href="#port" x="331" y="90"/><use href="#port" x="331" y="127"/><use href="#port" x="331" y="164"/>
+              <use href="#port" x="545" y="90"/><use href="#port" x="545" y="127"/><use href="#port" x="545" y="164"/>
+              <g stroke="#131124" stroke-width="5">
+                <rect x="370" y="221" width="39" height="28" rx="6" fill="#89809d"/>
+                <rect x="491" y="221" width="39" height="28" rx="6" fill="#89809d"/>
+                <path d="M450 62V26" stroke="#afa5be" stroke-width="7"/>
+                <circle cx="450" cy="24" r="10" fill="#ff758d"/>
+                <circle class="beacon" cx="450" cy="24" r="6" stroke="#ffcc9a" fill="white"/>
+                <rect x="350" y="61" width="200" height="174" rx="26" fill="#bc5060"/>
+                <rect x="350" y="53" width="200" height="171" rx="26" fill="url(#case)"/>
+                <path d="M366 70q5-8 16-8h133" stroke="#ffecad" stroke-width="4"/>
+                <rect x="370" y="78" width="160" height="102" rx="20" fill="#bb5c55"/>
+                <rect x="374" y="83" width="152" height="93" rx="17" fill="#182532"/>
+                <path d="M384 118V98q0-5 7-5h37" stroke="#344452" stroke-width="4"/>
+                <g stroke="#7cf9d4" class="face">
+                  <path d="M421 117v13m58-13v13" stroke-width="12"/>
+                  <path d="M438 143q12 12 24 0"/>
+                </g>
+                <circle cx="391" cy="201" r="10" fill="#fbecaa"/>
+                <circle cx="421" cy="201" r="10" fill="#ff83a0"/>
+                <path d="M462 196h50m-50 10h50" stroke-width="6"/>
+              </g>
+              <!-- Output windows -->
+              <g transform="translate(699 16)" color="#c6bdff">
+                <use href="#window"/>
+                <path d="M14 31h57m23 0h39M14 55h32m13 0h70" stroke="#9579ed" stroke-width="6"/>
+                <path d="M14 43h19m13 0h43m21 0h26" stroke="#ffad99" stroke-width="6"/>
+                <path d="M69 22v42" stroke="#fff" stroke-width="2"/>
+              </g>
+              <g transform="translate(699 107)" color="#ff9bb5">
+                <use href="#window"/>
+                <path d="M18 29v29l24-14Z" fill="currentColor"/>
+                <path d="M53 41v6m8-12v18m8-25v32m8-22v12m8-16v20m8-25v30m8-25v20m8-14v8m8-12v16m8-20v24m8-16v8" stroke="currentColor" stroke-width="4"/>
+              </g>
+              <g transform="translate(699 198)" color="#6ddac6">
+                <use href="#window"/>
+                <circle cx="33" cy="44" r="17" stroke="currentColor" stroke-width="4"/>
+                <path d="M26 44l5 5 10-11" stroke="#fff" stroke-width="3"/>
+                <path d="M64 33h68m-68 11h49m-49 11h57" stroke="currentColor" stroke-width="5"/>
+              </g>
+            </g>
+            <g class="sparks">
+              <use href="#spark" x="315" y="44"/><use href="#spark" x="578" y="222"/>
+              <use href="#spark" x="588" y="71"/><use href="#spark" x="299" y="240"/>
+            </g>
+          </svg>
+          <h2>Apparently, every hobby needs its own app.</h2>
+          <p>I’m Juha, a developer from Finland and CTO at <a href="https://clevoy.io/">Clevoy</a>. Here’s what happens when I get a little too interested in something.</p>
+          <ul>
+            <li>I play WoW, so I built a way to <a href="https://github.com/Koodattu/wcl-vod-review">jump from a combat log to the exact moment in a replay</a>.</li>
+            <li>I stream, so I let <a href="https://github.com/Koodattu/twitch-song-request-desktop">Twitch viewers pick the music</a>.</li>
+            <li>I get hungry, so I wrote <a href="https://github.com/Koodattu/lunch-menu-app">a lunch app that reads Word documents</a>.</li>
+          </ul>
+        </div>
+
+        <div id="exhibition" hidden>
+          <h2>Things I built because I was curious.</h2>
+          <p>I’m Juha, a developer from Finland and CTO at <a href="https://clevoy.io/">Clevoy</a>. These are a few of my experiments with games, Finnish speech and creative tools.</p>
+          <div class="gallery">
+            <a href="https://github.com/Koodattu/wcl-vod-review"><img src="raid.webp" alt="Gameplay above a combat timeline" width="960" height="468">WCL VOD Review</a>
+            <p>Click a raid event and see it happen in the recording.</p>
+            <a href="https://github.com/Koodattu/niilo22-dev"><img src="niilo.webp" alt="Finnish search results beside a video" width="960" height="479">Niilo22.dev</a>
+            <p>Search years of videos for that one Finnish phrase.</p>
+            <a href="https://github.com/Koodattu/voice-guided-imaging"><img src="voice.webp" alt="A spoken request turns a daytime photo into a night scene with fireworks" width="960" height="540">Voice-guided imaging</a>
+            <p>Describe a change out loud and watch the picture update.</p>
+          </div>
+        </div>
+        <footer><a href="https://github.com/Koodattu/projects">All projects</a> · <a href="https://github.com/Koodattu/project-ideas">Project ideas</a> · <a href="https://ala-ranta.la/">About me</a></footer>
+      </article>
+      <section class="pins">
+        <h2>Pinned</h2>
+        <div class="repos">
+          <div>
+            <h3><svg><use href="#repo"/></svg><a href="https://github.com/Koodattu/projects">projects</a><span>Public</span></h3>
+            <p>All current and past projects in one single readme with status, description, images and links.</p>
+          </div>
+          <div>
+            <h3><svg><use href="#repo"/></svg><a href="https://github.com/Koodattu/ala-ranta.la">ala-ranta.la</a><span>Public</span></h3>
+            <p>Personal website for personal information, CV, portfolio and project showcase.</p>
+            <div class="Astro">Astro</div>
+          </div>
+          <div>
+            <h3><svg><use href="#repo"/></svg><a href="https://github.com/Koodattu/suomiwow.vaarattu.tv">suomiwow.vaarattu.tv</a><span>Public</span></h3>
+            <p>Finnish World of Warcraft raiding guilds progress tracking</p>
+            <div class="TypeScript">TypeScript · <svg aria-label="Forks"><use href="#repo-forked"/></svg> 1</div>
+          </div>
+          <div>
+            <h3><svg><use href="#repo"/></svg><a href="https://github.com/Koodattu/ai-workshop-playground">ai-workshop-playground</a><span>Public</span></h3>
+            <p>An interactive web-based AI-powered IDE designed for workshops and learning environments.</p>
+            <div class="TypeScript">TypeScript</div>
+          </div>
+          <div>
+            <h3><svg><use href="#repo"/></svg><a href="https://github.com/Koodattu/voice-guided-imaging">voice-guided-imaging</a><span>Public</span></h3>
+            <p>A python demo application made for GPT Lab Seinäjoki -project, showcasing live transcription, translation, image generation and editing with LLMs running locally.</p>
+            <div class="Python">Python</div>
+          </div>
+          <div>
+            <h3><svg><use href="#repo"/></svg><a href="https://github.com/Koodattu/TUNI-Projects">TUNI-Projects</a><span>Public</span></h3>
+            <p>Tampere University course and work projects</p>
+            <div class="Python">Python</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
