@@ -1,67 +1,132 @@
-![Banner](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="prototypes/github/art/night.svg">
+  <img src="prototypes/github/art/day.svg" width="100%" alt="A desk with a guitar, a sleeping cat and a window over a Finnish lake.">
+</picture>
 
-# Hello there 👋
+<h2 align="center">My hobbies keep turning into software.</h2>
 
-My name is Juha Ala-Rantala, and I'm an end-to-end developer who's always interested in building something new!
+<p align="center">Moi! I’m Juha, a developer from Seinäjoki, Finland and CTO at <a href="https://clevoy.io/">Clevoy</a>.</p>
 
-- View my [projects showcase](https://github.com/Koodattu/projects) for reference or my infinite list of [project ideas](https://github.com/Koodattu/project-ideas) for inspiration!
-- Visit my [personal website](https://ala-ranta.la) or continue reading down below!
+<p align="center">I write code as Koodattu and stream as <a href="https://twitch.tv/vaarattu">Vaarattu</a>. This is where I share my experiments.</p>
 
-### 💭 About me
-- 🎯 Currently working at [Clevoy Oy](https://clevoy.io/) as a **Chief Technology Officer**, responsbile for the company's technical stack
-- 🎓 **Master of Science** in Information Technology graduate from [Tampere University](https://www.tuni.fi/en) with GPA of 4.52 (out of 5), received **max grade** of 5 (out of 5) for my [master's thesis](https://trepo.tuni.fi/handle/10024/230809)
-- 💼 I have over **8 years** of professional experience working as a **Software Engineer**, Developer and Designer
-- 🛠️ Familiar with many **tech stacks** on many **platforms**, including web, desktop and mobile applications
-- 📜 **Bachelor of Engineering** in Information Technology graduate from [Seinäjoki University of Applied Sciences](https://www.seamk.fi/) with GPA of 4.24 (out of 5), received **max grade** of 5 (out of 5) for my [bachelor's thesis](https://www.theseus.fi/handle/10024/168319)
-- 🔭 Always interested in everything about **technology**
+<p align="center"><a name="trail"></a><strong>Pick a stop on the map.</strong> Each one hides a letter of the cat’s name.</p>
 
-### 🎉 What I like to do on my free time
-- I have always had a passion for **🎮 Games**, watching cinematic **🎞️ Movies**, not to mention binge watching **📺 Shows**
-- Staying active by hitting the **💪 Gym**, exploring by **🚲 Biking**, clearing my head with **🚶 Walking**
-- Whats always rewarding is **💽 Content Creation**, to dive into all aspects of **🖥️ Technology**, the most exciting being **🥽 Virtual Reality**
-- I love exploring every genre of **🎧 Music**, alongside playing the **🎸 Guitar**, or the **🎹 Piano**
-- I never miss my daily cup of **☕ Coffee**, I'm constantly chasing the best **🥘 Food**, and enjoy the joy of **🍳 Cooking**
-- And lastly nothing beats motor vehicles like **🚗 Cars**, and the thrill of **🏍️ Bikes**
+<p align="center"><a href="#user-content-gaming"><img width="25%" src="assets/trail-shield.svg" alt="Gaming &amp; VR"></a><a href="#user-content-music"><img width="25%" src="assets/trail-headphones.svg" alt="Music &amp; streaming"></a><a href="#user-content-career"><img width="25%" src="assets/trail-mic.svg" alt="My path to CTO"></a><a href="#user-content-off-duty"><img width="25%" src="assets/trail-bowl.svg" alt="Off duty"></a></p>
 
-### 🚀 Project highlights
-- 🌐[Personal Website](https://github.com/Koodattu/ala-ranta.la)
-- 🌌[All Projects Showcase](https://github.com/Koodattu/projects)
+<div align="center">
+<details>
+<summary><strong>Travel journal</strong></summary>
+<div align="left">
 
-#### 🧹 Misc
-- 🌚[Niilo22 Luikautus Search](https://github.com/Koodattu/niilo22-dev)
+<details name="chapter">
+<summary><picture><img src="prototypes/github/art/shield.webp" width="36" align="middle" alt=""></picture> &nbsp; <strong>Gaming &amp; VR</strong></summary>
 
-#### ✨ GenAI
-- 🪄[AI-Powered Web Dev Workshop Playground](https://github.com/Koodattu/ai-workshop-playground)
-- 🎨[Simple AI-Powered Image Generation and Editing App](https://github.com/Koodattu/generative-imagining)
-- 🎙️[Voice-Guided Image Generation and Editing with Local and Cloud Models](https://github.com/Koodattu/voice-guided-imaging)
+<a name="gaming"></a>
+<picture><img align="right" width="108" src="prototypes/github/art/gamer.webp" alt="Juha in raid gear"></picture>
 
-#### 🎥 Twitch
-- 🎭[Vaarabot AI VTuber](https://github.com/Koodattu/vaarabot-ai-vtuber)
-- 🧭[Personal Twitch Stream Statistics Tracker](https://github.com/Koodattu/vaarattu.tv)
-- 🤖[AI-Powered Twitch Chat Bot](https://github.com/Koodattu/ai-vaarabot-ttv)
-- 🎵[Twitch Song Request Desktop](https://github.com/Koodattu/twitch-song-request-desktop)
-- 🎧[Twitch Spotify Song Request](https://github.com/Koodattu/twitch-spotify-song-request)
+**The guild behind the game**
 
-#### 🏰 World of Warcraft
-- 🛡️[Finnish World of Warcraft Guild Progress Tracker](https://github.com/Koodattu/wow-guild-progress-tracker)
-- 🔎[World of Warcraft Warcraftlogs combined with VOD Review](https://github.com/Koodattu/wcl-vod-review)
-- 🪓[Fyr'alath Data Tracker](https://github.com/Koodattu/fyralath-data-tracker)
+I love getting lost in a game, especially in VR. World of Warcraft brings out another side of me. After a night of raiding, I want to see how every other guild in Finland is doing, too.
 
-#### 🏫 Academy
-- 📓[TUNI Projects](https://github.com/Koodattu/tuni-projects)
-  - 📖[Trepo Analytics](https://github.com/Koodattu/trepo-analytics)
-  - 🛟[Unity 3D AI Assistant](https://github.com/Koodattu/unity-3d-ai-assistant)
-  - 📞[Whats AI Assistant](https://github.com/Koodattu/whats-ai-assistant)
-  - 🔊[AI Voice Assistant Framework](https://github.com/Koodattu/TUNI-Projects/tree/main/voice-ai-assistant-framework)
-  - 🏆[GPT Lab Scorekeeper](https://github.com/Koodattu/TUNI-Projects/tree/main/gpt-lab-score-keeper)
-  
-- 📘[SeAMK Projects](https://github.com/Koodattu/seamk-projects)
-  - 📅[SeAMK Lukkari](https://github.com/Koodattu/SeAMK-Lukkari)
-  - 🍛[Räccis SeAMK Food Royale](https://github.com/Koodattu/SeAMK-Projects/tree/main/jere-food-royale-android)
-  - ☕[Tsumppi Coffee Shop](https://github.com/Koodattu/tsumppi-coffee-shop)
-  - 🎓[SeAMK WinhaWille](https://github.com/Koodattu/SeAMK-Projects/tree/main/seamk-winhawille)
-  - 🍔[SeAMK Ruoka](https://github.com/Koodattu/SeAMK-Projects/tree/main/seamk-ruoka)
+<details>
+<summary>What I built for players</summary>
 
-#### 🥪 Food
-- 🍱[Sodexo Lunch Menu App](https://github.com/Koodattu/sodexo-flutter-lunch-app)
-- 🍲[Staff Restaurant Lunch Menu App](https://github.com/Koodattu/lunch-menu-app)
+- [SuomiWoW](https://github.com/Koodattu/suomiwow.vaarattu.tv) follows Finnish guilds through each raid tier.
+- [Character Analyzer](https://github.com/Koodattu/wow-character-analyzer) looks at performance in raids and dungeons.
+- [Copper](https://github.com/Koodattu/wow-profession-profit-calculation) checks whether crafting an item beats selling the materials.
+
+</details>
+
+Letter 1 of 4 &nbsp; <kbd>K</kbd> &nbsp; · &nbsp; [Back to the map](#user-content-trail)
+
+</details>
+
+<details name="chapter">
+<summary><picture><img src="prototypes/github/art/headphones.webp" width="36" align="middle" alt=""></picture> &nbsp; <strong>Music &amp; streaming</strong></summary>
+
+<a name="music"></a>
+<picture><img align="right" width="108" src="prototypes/github/art/music.webp" alt="Juha with headphones and a guitar"></picture>
+
+**Behind the headphones**
+
+I’ll give just about any genre a listen. I play guitar and piano, and when I’m live as [Vaarattu](https://twitch.tv/vaarattu), I let chat pick the soundtrack. The stream doubles as my playground for ideas about video, audio and AI.
+
+<details>
+<summary>Inside my stream setup</summary>
+
+- [Vaarattu.tv](https://github.com/Koodattu/vaarattu.tv) tells the stories behind chat messages, emotes and watch time.
+- [Vaarabot](https://github.com/Koodattu/ai-vaarabot-ttv) is a chat bot that can see what’s on the stream.
+- [Shorts Clipper](https://github.com/Koodattu/vaarattu-shorts-clipper) is an experiment in finding conversations worth clipping from Finnish streams.
+
+</details>
+
+Letter 2 of 4 &nbsp; <kbd>I</kbd> &nbsp; · &nbsp; [Back to the map](#user-content-trail)
+
+</details>
+
+<details name="chapter">
+<summary><picture><img src="prototypes/github/art/mic.webp" width="36" align="middle" alt=""></picture> &nbsp; <strong>My path to CTO</strong></summary>
+
+<a name="career"></a>
+<picture><img align="right" width="108" src="prototypes/github/art/speaker.webp" alt="Juha holding a microphone"></picture>
+
+**From industrial software to AI workshops**
+
+I started out writing industrial software. After engineering studies at SeAMK, I earned my master’s and researched applied AI at Tampere University. Now I lead technology at Clevoy and still build everything from the mobile app to the infrastructure behind it.
+
+<details>
+<summary>Talks and experiments</summary>
+
+- [Lakeus-Devaus](https://github.com/Koodattu/lakeus-devaus-2026) covers how AI changed software development from 2022 to 2026.
+- [Kuopio Pelaa](https://github.com/Koodattu/kuopio-pelaa-2026) pairs a talk with a hands-on game prototyping workshop.
+- [Live Voting](https://github.com/Koodattu/live-voting-visualization) lets the audience steer a talk from their phones.
+
+</details>
+
+Letter 3 of 4 &nbsp; <kbd>S</kbd> &nbsp; · &nbsp; [Back to the map](#user-content-trail)
+
+</details>
+
+<details name="chapter">
+<summary><picture><img src="prototypes/github/art/bowl.webp" width="36" align="middle" alt=""></picture> &nbsp; <strong>Off duty</strong></summary>
+
+<a name="off-duty"></a>
+<picture><img align="right" width="108" src="prototypes/github/art/coffee.webp" alt="Juha taking a coffee break"></picture>
+
+**Coffee first. Then we’ll see.**
+
+Coffee is a daily ritual. I lift weights, bike and take long walks to clear my head. I’m also into cars, motorbikes and cooking. A good evening might end with a film or a few more episodes than I planned.
+
+<details>
+<summary>Things I made for everyday life</summary>
+
+- [Mihin lounaalle?](https://github.com/Koodattu/lounaspaikka-recommendations) compares lunch menus within 50 km of Seinäjoki.
+- [Autokauppa](https://github.com/Koodattu/autokauppa-analysis) explores the Finnish car market through vehicle listings.
+
+</details>
+
+Letter 4 of 4 &nbsp; <kbd>U</kbd> &nbsp; · &nbsp; [Back to the map](#user-content-trail)
+
+</details>
+
+</div>
+</details>
+
+<details>
+<summary><picture><img src="prototypes/github/art/cat.webp" width="64" align="middle" alt=""></picture> &nbsp; <strong>What’s my name?</strong></summary>
+
+<div align="left">
+
+**Kisu!** You found the cat’s notebook. Here are three projects I was sitting on.
+
+- [Lid Less](https://github.com/Koodattu/lid-less) keeps a MacBook awake with the lid closed. More room for a nap.
+- [Niilo22.dev](https://github.com/Koodattu/niilo22-dev) finds the exact moment someone said that one Finnish phrase.
+- [Trepo Analytics](https://github.com/Koodattu/trepo-analytics) takes you down a rabbit hole in Tampere University’s research archive.
+
+</div>
+</details>
+</div>
+
+---
+
+<p align="center"><a href="https://github.com/Koodattu/projects">All projects</a> &nbsp; · &nbsp; <a href="https://github.com/Koodattu/project-ideas">Project ideas</a> &nbsp; · &nbsp; <a href="https://ala-ranta.la/">My website</a></p>
