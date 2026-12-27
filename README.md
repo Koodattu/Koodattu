@@ -129,4 +129,4 @@ Letter 4 of 4 &nbsp; <kbd>U</kbd> &nbsp; · &nbsp; [Back to the map](#user-conte
 
 ---
 
-<p align="center"><a href="https://github.com/Koodattu/projects">All projects</a> &nbsp; · &nbsp; <a href="https://github.com/Koodattu/project-ideas">Project ideas</a> &nbsp; · &nbsp; <a href="https://ala-ranta.la/">My website</a></p>
+<p align="center"><a href="https://github.com/Koodattu/projects">Projects</a> &nbsp; · &nbsp; <a href="https://github.com/Koodattu/project-ideas">Ideas</a> &nbsp; · &nbsp; <a href="https://ala-ranta.la/">Website</a></p>
