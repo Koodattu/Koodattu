@@ -11,7 +11,7 @@
 
 <p align="center"><a name="trail"></a><strong>Pick a stop on the map.</strong> Each one hides a letter of the cat’s name.</p>
 
-<p align="center"><a href="#user-content-gaming"><img width="25%" src="assets/trail-shield.svg" alt="Gaming &amp; VR"></a><a href="#user-content-music"><img width="25%" src="assets/trail-headphones.svg" alt="Music &amp; streaming"></a><a href="#user-content-career"><img width="25%" src="assets/trail-mic.svg" alt="My path to CTO"></a><a href="#user-content-off-duty"><img width="25%" src="assets/trail-bowl.svg" alt="Off duty"></a></p>
+<p align="center"><a href="#user-content-gaming"><img width="25%" src="assets/trail-shield.svg" title="Gaming, VR and tools for raiders" alt="Gaming &amp; VR"></a><a href="#user-content-music"><img width="25%" src="assets/trail-headphones.svg" title="Music and my streaming setup" alt="Music &amp; streaming"></a><a href="#user-content-career"><img width="25%" src="assets/trail-mic.svg" title="My path from industrial software to CTO" alt="My path to CTO"></a><a href="#user-content-off-duty"><img width="25%" src="assets/trail-bowl.svg" title="Coffee, cooking and life off duty" alt="Off duty"></a></p>
 
 <div align="center">
 <details>
